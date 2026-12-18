@@ -1,5 +1,11 @@
 # Inventory Management System
 
+## Live Demo
+
+Frontend: https://agasthyaharichandran934-svg.github.io/inventory-management-system/
+
+Note: This is a frontend-only deployment. Backend functionality requires a running Django server and PostgreSQL database.
+
 ## 1. Project Overview
 
 The Inventory Management System is a web-based application designed to help companies manage products, warehouses, stock levels, stock movements and employees.
